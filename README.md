@@ -17,9 +17,9 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 - [Environment Optimization](#environment-optimization)
 - [Model Routing and Selection](#model-routing-and-selection)
 - [Evolutionary and Self-Improving Systems](#evolutionary-and-self-improving-systems)
-- [Agent RL Training](#agent-rl-training)
 - [Measurement and Observability](#measurement-and-observability)
-- [Related Lists](#related-lists)
+  - [Benchmarks](#benchmarks)
+- [Agent RL Training](#agent-rl-training)
 
 ## Skill Optimization
 
@@ -29,6 +29,11 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 - [Resource2Skill](https://github.com/microsoft/Resource2Skill) - Distills human-created multimodal resources into executable skills that agents can browse, compose and run.
 - [SkillLens](https://github.com/microsoft/SkillLens) - Framework for studying model-generated skills across the experience → extraction → consumption lifecycle.
 - [darwin-skill](https://github.com/alchaincyf/darwin-skill) - Autoresearch-style loop for Claude Code skills: evaluate, improve, test, then keep or revert.
+- [EvoSkill](https://github.com/sentient-agi/EvoSkill) - Discovers and refines skills and prompts for coding agents (Claude Code, Codex CLI, OpenCode, OpenHands) by evolving them from benchmark failures.
+- [SkillClaw](https://github.com/AMAP-ML/SkillClaw) - Evolves agent skills in the background from real sessions, aggregating lessons across sessions, agents and users.
+- [AutoSkill](https://github.com/ECNU-ICALK/AutoSkill) - Extracts reusable skills from dialogues and trajectories, then keeps improving them through merging, versioning, replay and mutation.
+- [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Anthropic's skill for drafting, evaluating and benchmarking Agent Skills, including a script that optimizes when a skill triggers.
+- [Voyager](https://github.com/MineDojo/Voyager) - Lifelong-learning agent that grows a library of executable code skills checked by self-verification and environment feedback.
 
 ## Prompt and Program Optimization
 
@@ -38,9 +43,18 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 - [GEPA](https://github.com/gepa-ai/gepa) - Reflective, Pareto-aware evolution of prompts, code and other text components.
 - [TextGrad](https://github.com/zou-group/textgrad) - Automatic "differentiation" via text: LLM feedback backpropagated as textual gradients.
 - [Trace](https://github.com/microsoft/Trace) - End-to-end generative optimization of AI agents, with prompts, code and parameters as trainable nodes.
+- [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) - Library for building LLM apps and auto-optimizing their prompts and few-shot demos with text-gradient and demo optimizers.
+- [SAMMO](https://github.com/microsoft/sammo) - Structure-aware, multi-objective optimization of metaprompts, treating prompts as programs and searching over their structure.
+- [Opik Agent Optimizer](https://github.com/comet-ml/opik/tree/main/sdks/opik_optimizer) - One API over evolutionary, few-shot Bayesian, GEPA and meta-prompt optimizers for agent prompts and MCP tool use.
 - [PromptWizard](https://github.com/microsoft/PromptWizard) - Task-aware, agent-driven prompt optimization through self-critique and refinement.
 - [Promptomatix](https://github.com/SalesforceAIResearch/promptomatix) - Automatic prompt optimization framework that turns task descriptions into optimized prompts.
+- [prompt-ops](https://github.com/meta-llama/prompt-ops) - Converts prompts written for other LLMs into Llama-optimized ones, evaluated against your data.
+- [Prompt Learning](https://github.com/Arize-ai/prompt-learning) - Optimizes agent prompts from natural-language evaluator feedback instead of scalar scores, in an agent → evaluator → meta-prompt loop.
+- [AutoPrompt](https://github.com/Eladlev/AutoPrompt) - Intent-based prompt calibration that refines a prompt on synthetic boundary cases.
+- [EvoPrompt](https://github.com/beeevita/EvoPrompt) - Genetic and differential evolution over populations of discrete prompts, with an LLM as the mutation operator (ICLR 2024).
+- [PromptAgent](https://github.com/maitrix-org/PromptAgent) - Prompt optimization as strategic planning: Monte Carlo tree search over prompts revised from error feedback (ICLR 2024).
 - [OPRO](https://github.com/google-deepmind/opro) - Official code for "Large Language Models as Optimizers".
+- [APE](https://github.com/keirp/automatic_prompt_engineer) - Automatic Prompt Engineer: LLM-proposed instructions selected by held-out score (ICLR 2023).
 
 ## Context and Experience Learning
 
@@ -48,13 +62,30 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 
 - [ACE](https://github.com/ace-agent/ace) - Agentic Context Engineering: evolving playbooks of strategies that grow through generation, reflection and curation.
 - [Agentic Context Engine](https://github.com/kayba-ai/agentic-context-engine) - Library that lets agents learn from their own execution experience.
+- [Dynamic Cheatsheet](https://github.com/suzgunmirac/dynamic-cheatsheet) - Test-time learning with a self-curated memory of reusable strategies and code snippets for black-box LLMs.
+- [ReasoningBank](https://github.com/google-research/reasoning-bank) - Distills reasoning strategies from both successful and failed trajectories into reusable memory, with memory-aware test-time scaling.
+- [Agent Workflow Memory](https://github.com/zorazrw/agent-workflow-memory) - Induces reusable workflows from past trajectories and feeds them back to guide future web-navigation tasks.
+- [Memento](https://github.com/Memento-Teams/Memento) - Continual learning without fine-tuning: case-based reasoning over a growing bank of past trajectories improves a planner–executor agent.
+- [autocontext](https://github.com/greyhaven-ai/autocontext) - Turns agent runs into distilled playbooks and lessons that are fed back as context in later runs.
+- [LangMem](https://github.com/langchain-ai/langmem) - Extracts and consolidates knowledge from interactions and refines agent prompts from feedback.
+- [Reflexion](https://github.com/noahshinn/reflexion) - Verbal reinforcement: agents reflect on failures and store the reflections as episodic memory (NeurIPS 2023).
+- [ExpeL](https://github.com/LeapLabTHU/ExpeL) - Agents gather experience across tasks and extract natural-language insights to reuse later (AAAI 2024).
 
 ## Harness Optimization
 
 *Shape or minimize the scaffolding the model runs inside.*
 
 - [FreeHand](https://github.com/microsoft/FreeHand) - Minimal harness that leaves decisions to the model: a ~200-word prompt, one bash tool and a self-edited context.
+- [Meta-Harness](https://github.com/stanford-iris-lab/meta-harness) - End-to-end search over task-specific harnesses (what a fixed model stores, retrieves and sees), with reference experiments on Terminal-Bench.
+  - [metaharness](https://github.com/SuperagenticAI/metaharness) - Unofficial Python library and CLI running a Meta-Harness-style outer loop over instruction files and scripts around coding agents.
+- [Agentic Harness Engineering](https://github.com/china-qijizhifeng/agentic-harness-engineering) - Observability-driven evolution of coding-agent harnesses, split into git-tracked components and improved from trace digests.
+- [AutoAgent](https://github.com/thirdlayerinc/autoagent) - Autoresearch-style loop where a meta-agent rewrites a single-file harness (prompt, tools, routing) and hill-climbs a benchmark.
+- [auto-harness](https://github.com/neosigmaai/auto-harness) - Mines benchmark failures, edits the agent's prompt and tools, and gates each change on a self-maintained regression suite.
+- [RHO](https://github.com/wbopan/retro-harness) - Retrospective Harness Optimization: improves skills, tools and workflows from an agent's own past trajectories, without labels.
+- [Continual Harness](https://github.com/sethkarten/continual-harness) - Reset-free online adaptation where an LLM refiner rewrites the system prompt, sub-agents, skills and memory mid-episode.
+- [Beagle](https://github.com/SalesforceAIResearch/Beagle) - Platform for evaluating and evolving agent harnesses at scale, including DarwinX evolution against verifier-backed tasks.
 - [agentdescent](https://github.com/ThinkFlowLab/agentdescent) - "Gradient descent where the parameters are agents": parallel, asynchronous evolution of skills, prompts and harnesses, with diffs as gradients.
+- [A-Evolve](https://github.com/A-EVO-Lab/a-evolve) - Infrastructure for evolving an agent's harness, skills and prompts against a benchmark with pluggable algorithms, GEPA among them.
 
 ## Workflow and Agent Design Search
 
@@ -62,6 +93,10 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 
 - [AFlow](https://github.com/FoundationAgents/AFlow) - Automated agentic workflow generation using Monte Carlo tree search over code-represented workflows (ICLR 2025 oral).
 - [ADAS](https://github.com/ShengranHu/ADAS) - Automated Design of Agentic Systems: a meta agent that programs new agents (ICLR 2025).
+- [MaAS](https://github.com/bingreeky/MaAS) - Multi-agent Architecture Search that samples a query-specific multi-agent system from an agentic supernet (ICML 2025 oral).
+- [GPTSwarm](https://github.com/metauto-ai/GPTSwarm) - Agents as computational graphs, optimizing both node prompts and edge connectivity (ICML 2024 oral).
+- [AgentSquare](https://github.com/tsinghua-fib-lab/AgentSquare) - Searches a modular design space of planning, reasoning, tool-use and memory modules through module evolution and recombination.
+- [MetaAgent](https://github.com/SaFo-Lab/MetaAgent) - Builds a multi-agent system as a finite state machine from a task description and refines it without external data (ICML 2025).
 - [EvoAgentX](https://github.com/ANative-Lab/EvoAgentX) - Framework for building and automatically evolving multi-agent workflows.
 
 ## Evaluator Optimization
@@ -69,12 +104,24 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 *Optimize the judge, not just the agent.*
 
 - [EvalOpt](https://github.com/microsoft/EvalOpt) - Evolves evaluators for open-ended tasks from pairwise human preferences, learning what to check and how to score.
+- [OpenJudge](https://github.com/agentscope-ai/OpenJudge) - Generates scenario-specific rubrics as graders and turns them into reward signals, including rubrics learned from preference data.
+- [LLM-Rubric](https://github.com/microsoft/LLM-Rubric) - Calibrates multi-dimensional LLM rubric judgments to individual human annotators (ACL 2024).
+- [RewardBench](https://github.com/allenai/reward-bench) - Benchmark and tooling for measuring reward models and LLM judges before you optimize against them.
 
 ## Environment Optimization
 
 *Generate the practice environments an agent needs.*
 
 - [EnvOpt](https://github.com/microsoft/EnvOpt) - Maps a policy's failures, then plans and builds targeted tool-use training environments for them.
+- [AutoEnv](https://github.com/FoundationAgents/AutoEnv) - Generates agent environments from text themes by factoring them into dynamics, observations and rewards.
+- [EnvScaler](https://github.com/RUC-NLPIR/EnvScaler) - Synthesizes tool-interactive environments as code, with tasks and checkers, at scale.
+- [Agent-World](https://github.com/RUC-NLPIR/Agent-World) - Scales real-world environment synthesis so general agents keep evolving on newly built environments.
+- [TaskCraft](https://github.com/OPPO-PersonalAI/TaskCraft) - Generates verifiable multi-tool agentic tasks with adjustable difficulty, plus execution trajectories.
+- [Toucan](https://github.com/TheAgentArk/Toucan) - Synthesizes tool-agent tasks and trajectories from hundreds of real MCP servers.
+- [SWE-smith](https://github.com/SWE-bench/SWE-smith) - Builds software-engineering task instances from any Python repo by injecting bugs validated by tests.
+- [Reasoning Gym](https://github.com/open-thought/reasoning-gym) - Procedurally generated reasoning environments with verifiable rewards and adjustable difficulty for curricula.
+- [Verifiers](https://github.com/PrimeIntellect-ai/verifiers) - Library for building multi-turn, tool-using RL environments and evals as reusable modules with rubrics.
+  - [OpenEnv](https://github.com/openenv/OpenEnv) - Shared interface specification for agentic RL environments.
 
 ## Model Routing and Selection
 
@@ -82,22 +129,27 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 
 - [AgentOpt](https://github.com/AgentOptimizer/agentopt) - Finds the best LLM combination for each step of an agent, trading off accuracy, cost and latency.
   - [agentopt-research](https://github.com/AgentOptimizer/agentopt-research) - Code for "Which Model for Which Role? Cost-Efficient Pareto Recommendation for LLM Agentic Workflows".
+- [MasRouter](https://github.com/yanweiyue/masrouter) - Learns per-query collaboration mode, role allocation and LLM assignment for multi-agent systems (ACL 2025).
+- [LLMRouter](https://github.com/ulab-uiuc/LLMRouter) - Library of LLM routing algorithms with shared training, evaluation and serving.
+- [RouteLLM](https://github.com/lm-sys/RouteLLM) - Framework for training and serving routers that send each query to a strong or a weak model to cut cost at fixed quality.
+- [BEST-Route](https://github.com/microsoft/best-route-llm) - Selects both the model and the number of samples per query to trade quality against cost (ICML 2025).
+- [FrugalGPT](https://github.com/stanford-futuredata/FrugalGPT) - LLM cascades that try cheaper models first and stop when a learned scorer accepts the answer.
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) - Policy-driven layer that picks or combines models per call from request signals such as intent and reasoning need.
+- [Plano](https://github.com/katanemo/plano) - AI-native proxy with a small routing model that sends requests to models based on stated preferences (formerly archgw).
+- [NeMo Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) - Routes traffic across models and providers, with benchmarking to tune cost against performance.
 
 ## Evolutionary and Self-Improving Systems
 
 *Open-ended search where agents or programs rewrite themselves.*
 
 - [Darwin Gödel Machine](https://github.com/jennyzzt/dgm) - Open-ended evolution of self-improving coding agents that rewrite their own code.
+- [Huxley-Gödel Machine](https://github.com/metauto-ai/HGM) - Self-improving coding agent that grows a tree of self-modifications, guided by an estimate of each lineage's long-term productivity.
+- [HyperAgents](https://github.com/facebookresearch/HyperAgents) - Self-referential agents that edit both their task-solving code and their own self-improvement procedure.
+- [Gödel Agent](https://github.com/Arvid-pku/Godel_Agent) - Self-referential framework in which an agent inspects and rewrites its own logic at run time.
+- [Self-Improving Coding Agent](https://github.com/MaximeRobeyns/self_improving_coding_agent) - Coding agent that benchmarks itself and edits its own codebase to raise its scores.
+- [Live-SWE-agent](https://github.com/OpenAutoCoder/live-swe-agent) - Software engineering agent that writes and revises its own tools at run time, starting from a minimal scaffold.
 - [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) - Open-source implementation of AlphaEvolve-style evolutionary code optimization.
-
-## Agent RL Training
-
-*When you do want to update weights: RL frameworks built for multi-step agents.*
-
-- [Agent Lightning](https://github.com/microsoft/agent-lightning) - Trainer that adds RL and prompt optimization to existing agents with almost no code changes.
-- [ART](https://github.com/OpenPipe/ART) - Agent Reinforcement Trainer: GRPO training for multi-step agents on real-world tasks.
-- [verl](https://github.com/verl-project/verl) - Flexible, efficient RL post-training framework (HybridFlow).
-- [rLLM](https://github.com/rllm-org/rllm) - Open-source framework for reinforcement learning of LLMs and agents.
+- [ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) - Sample-efficient evolutionary program search with LLM mutation, novelty rejection and island populations.
 
 ## Measurement and Observability
 
@@ -106,7 +158,45 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 - [DeepEval](https://github.com/confident-ai/deepeval) - LLM evaluation framework with agent and tool-use metrics.
 - [Opik](https://github.com/comet-ml/opik) - Tracing, automated evaluation and monitoring for LLM apps and agentic workflows.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source agent observability, evals and prompt management on OpenTelemetry.
+- [Arize Phoenix](https://github.com/Arize-ai/phoenix) - OpenTelemetry-based tracing, evaluation, datasets and experiments for LLM apps and agents.
+- [MLflow](https://github.com/mlflow/mlflow) - AI engineering platform with agent tracing, GenAI evaluation, a prompt registry and prompt optimization.
+- [Weave](https://github.com/wandb/weave) - Toolkit for tracing, evaluating and comparing LLM applications and agents.
+- [Laminar](https://github.com/lmnr-ai/lmnr) - Self-hostable observability and evaluation platform built for AI agents.
+- [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentations that export LLM and agent traces to any backend.
+- [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework for LLM and agent evaluations with tool use, sandboxes and scorers.
+- [AgentEvals](https://github.com/langchain-ai/agentevals) - Ready-made evaluators that score agent trajectories against references or with LLM judges.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - SDK for agent monitoring, cost tracking and benchmarking.
+
+### Benchmarks
+
+*Fixed task suites to score an optimized agent against.*
+
+- [Harbor](https://github.com/harbor-framework/harbor) - Framework for evaluating agents and generating RL rollouts across containerized benchmarks such as Terminal-Bench.
+- [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Evaluates coding agents on resolving real GitHub issues.
+- [τ²-bench](https://github.com/sierra-research/tau2-bench) - Tool-agent-user interaction benchmark in simulated customer-service domains.
+- [BrowserGym](https://github.com/ServiceNow/BrowserGym) - Gym environment that unifies web-agent benchmarks such as WebArena, WorkArena and MiniWoB.
+- [OSWorld](https://github.com/xlang-ai/OSWorld) - Open-ended tasks for multimodal agents in real computer environments.
+- [AgentBench](https://github.com/THUDM/AgentBench) - Multi-environment benchmark for evaluating LLMs as agents (ICLR 2024).
+- [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) - Community collection of ready-to-run agentic and capability evals for Inspect.
+
+## Agent RL Training
+
+*When you do want to update weights: RL frameworks built for multi-step, tool-using agents.*
+
+- [Agent Lightning](https://github.com/microsoft/agent-lightning) - Trainer that adds RL and prompt optimization to existing agents with almost no code changes.
+- [ART](https://github.com/OpenPipe/ART) - Agent Reinforcement Trainer: GRPO training for multi-step agents on real-world tasks.
+- [verl](https://github.com/verl-project/verl) - Flexible, efficient RL post-training framework (HybridFlow).
+  - [verl-agent](https://github.com/langfengQ/verl-agent) - Extension of verl for long-horizon, multi-turn LLM and VLM agents with GiGPO.
+  - [Search-R1](https://github.com/PeterGriffinJin/Search-R1) - Reference implementation for training LLMs to reason and call search engines with RL.
+- [rLLM](https://github.com/rllm-org/rllm) - Open-source framework for reinforcement learning of LLMs and agents.
+- [SkyRL](https://github.com/skyrl-project/SkyRL) - Modular full-stack RL library for long-horizon, tool-using agents with gym-style environments.
+- [AReaL](https://github.com/areal-project/AReaL) - Fully asynchronous RL system that connects existing agent applications to RL training.
+- [prime-rl](https://github.com/PrimeIntellect-ai/prime-rl) - Asynchronous trainer for agentic RL at scale on Verifiers environments.
+- [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) - Ray- and vLLM-based RL framework with PPO, REINFORCE++ and asynchronous multi-turn agent training.
+- [slime](https://github.com/THUDM/slime) - Megatron- and SGLang-based RL framework with customizable rollouts for agentic, multi-turn training.
+- [ROLL](https://github.com/alibaba/ROLL) - Scalable RL library with dedicated pipelines for multi-turn agent-environment interaction.
+- [RAGEN](https://github.com/mll-lab-nu/RAGEN) - Multi-turn agent RL built on StarPO, with diagnostics for reasoning collapse.
+- [Agent-R1](https://github.com/AgentR1/Agent-R1) - End-to-end RL framework for training LLM agents that call tools across multiple turns.
 
 ## Related Lists
 
@@ -120,14 +210,16 @@ Paper lists and neighbouring topics:
 - [awesome-prompt-optimization](https://github.com/malteos/awesome-prompt-optimization) - Manual and automatic prompt optimization.
 - [awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) - Tools and patterns for agent harnesses.
 - [Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) - Context engineering survey and resources.
+- [Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) - Paper list for "Memory in the Age of AI Agents: A Survey".
+- [Awesome-AI-Memory](https://github.com/IAAR-Shanghai/Awesome-AI-Memory) - Knowledge base on memory for LLMs and agents.
+- [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - Directory of agent skills from official teams and the community.
+- [Awesome-LLM-as-a-judge](https://github.com/llm-as-a-judge/Awesome-LLM-as-a-judge) - Papers on LLM-as-a-judge methods and evaluation.
+- [Awesome-Routing-LLMs](https://github.com/MilkThink-Lab/Awesome-Routing-LLMs) - Papers on routing queries across LLMs.
 - [Awesome-Agent-RL](https://github.com/0russwest0/Awesome-Agent-RL) - Reinforcement learning for agents.
+- [Awesome-AgenticLLM-RL-Papers](https://github.com/HHHHHejia/Awesome-AgenticLLM-RL-Papers) - Paper list for the agentic RL for LLMs survey.
+- [AgentsMeetRL](https://github.com/thinkwee/AgentsMeetRL) - Open-source agentic RL projects compared by environment, reward and algorithm.
+- [Awesome-RL-for-LRMs](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) - Reading list for "A Survey of Reinforcement Learning for Large Reasoning Models".
 
 ## Contributing
 
 Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
-
-## License
-
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the contributors have waived all copyright and related rights to this work.
