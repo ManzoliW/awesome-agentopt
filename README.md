@@ -112,6 +112,7 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
   - [claude-smart](https://github.com/ReflexioAI/claude-smart) - Reflexio plugin for Claude Code, Codex and OpenCode that learns project and shared skills from session corrections.
 - [EvoOntology](https://github.com/ruc-datalab/EvoOntology) - Builds a versioned ontology over a user's data, serves it to data agents through MCP and evolves it from interaction history.
 - [ACON](https://github.com/microsoft/acon) - Agent Context Optimization: refines natural-language context-compression guidelines from failures, then distills the compressor into smaller models.
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Local Rust CLI that optimizes prompt and chat context against a token budget by compressing logs, compacting JSON, deduplicating repeated lines and summarizing long chats before they are sent to Claude.
 - [backpass](https://github.com/kunchenguid/backpass) - Treats AGENTS.md, CLAUDE.md and project skills as trainable weights, mining session transcripts for small, evidence-backed edits.
 - [claude-reflect](https://github.com/BayramAnnakov/claude-reflect) - Captures corrections from Claude Code sessions and turns them, after review, into CLAUDE.md or AGENTS.md rules and skills.
 - [LangMem](https://github.com/langchain-ai/langmem) - Extracts and consolidates knowledge from interactions and refines agent prompts from feedback.
