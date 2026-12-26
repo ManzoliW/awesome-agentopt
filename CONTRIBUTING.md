@@ -16,6 +16,8 @@ A project fits if it **optimizes an AI agent or its surroundings** (skills, prom
   - [Name](https://github.com/owner/repo) - What it optimizes and how.
   ```
 
+- Add a venue tag such as `(ICLR 2026)` or `(ICML 2026 oral)` only when the project's README or repository description states the acceptance.
+- Methods that update model weights belong in Agent RL Training. Use Harness Optimization for tools that optimize your agent against your benchmark, and Evolutionary and Self-Improving Systems for open-ended search where agents or programs modify themselves.
 - Don't use marketing words ("revolutionary", "the best"). Describe what the project does.
 - The project must be public, maintained (a commit in the last 12 months, or a recognized reference implementation) and have a README that explains its usage.
 - If the repository uses GitHub topics, consider asking its maintainers to add [`agentopt`](https://github.com/topics/agentopt).
