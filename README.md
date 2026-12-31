@@ -330,6 +330,7 @@ Projects tagged with [`agentopt`](https://github.com/topics/agentopt) on GitHub 
 - [VeRO](https://github.com/scaleapi/vero) - Evaluation harness for coding agents acting as agent optimizers, with versioned candidates and budget-limited evaluation (ICML 2026).
 - [SkillLens](https://github.com/microsoft/SkillLens) - Framework for studying model-generated skills across the experience → extraction → consumption lifecycle.
 - [RewardBench](https://github.com/allenai/reward-bench) - Benchmark and tooling for measuring reward models and LLM judges before you optimize against them.
+- [NeoMundi OpenTelemetry integration](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel) - Connects OpenTelemetry instrumentation with behavioral measurements for AI applications.
 
 ## Agent RL Training
 
